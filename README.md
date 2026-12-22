@@ -78,6 +78,10 @@ LIQUID_API_URL=https://blockstream.info/liquid/api/ npm test
 
 Requests have a 15-second timeout. The suite uses one worker and does not retry requests. The shared API client checks the expected HTTP status and, for JSON requests, the content type; failures include endpoint and response context where available.
 
+## Continuous integration
+
+Pushes and pull requests run dependency installation and TypeScript typechecking without calling the public API. The live API suite has no schedule and runs only when manually started from GitHub Actions with **Run live API tests** enabled. It uses one worker and does not retry requests.
+
 ## Latest execution
 
 The previous full run completed with **11 passed, 0 failed** before the latest test updates. The current 10-test suite has not been run yet; record its timestamp, timezone, and passed/failed/skipped counts after running it.
