@@ -1,5 +1,5 @@
 import { defineConfig } from '@playwright/test';
-import { apiBaseUrl, requestTimeoutMs } from './src/config';
+import { apiBaseUrl, requestTimeoutMs } from './src/config/config';
 
 export default defineConfig({
   testDir: './tests',

@@ -1,0 +1,242 @@
+{
+	"id": "96df1f9b-414c-4c13-b9d1-767102798dc5",
+	"name": "Liquid Esplora",
+	"timestamp": "2026-12-22T20:19:07.565Z",
+	"collection_id": "58382424-94601990-2960-4a27-8c96-7f5b5151a1f4",
+	"folder_id": 0,
+	"environment_id": "0",
+	"totalPass": 0,
+	"delay": 0,
+	"persist": true,
+	"status": "finished",
+	"startedAt": "2026-12-22T20:19:03.973Z",
+	"totalFail": 0,
+	"results": [
+		{
+			"id": "68ea9caf-29e8-496a-866c-4b926809e922",
+			"name": "get the latest height",
+			"url": "https://blockstream.info/liquid/api/blocks/tip/height",
+			"time": 747,
+			"responseCode": {
+				"code": 200,
+				"name": "OK"
+			},
+			"tests": {},
+			"testPassFailCounts": {},
+			"times": [
+				747
+			],
+			"allTests": [
+				{}
+			]
+		},
+		{
+			"id": "7087c128-7293-4e3f-8ba7-3ed6f040cfa2",
+			"name": "hash of the liquid block at given height",
+			"url": "https://blockstream.info/liquid/api//block-height/4200018",
+			"time": 236,
+			"responseCode": {
+				"code": 200,
+				"name": "OK"
+			},
+			"tests": {},
+			"testPassFailCounts": {},
+			"times": [
+				236
+			],
+			"allTests": [
+				{}
+			]
+		},
+		{
+			"id": "d676b6fa-21d7-47d7-bd53-ec0c633481b2",
+			"name": "inspect block",
+			"url": "https://blockstream.info/liquid/api/block/4f6ea38adce3e8cc2e4c22497327a63be24867b3ccb49ccd1faa8c717e4c2119",
+			"time": 231,
+			"responseCode": {
+				"code": 200,
+				"name": "OK"
+			},
+			"tests": {},
+			"testPassFailCounts": {},
+			"times": [
+				231
+			],
+			"allTests": [
+				{}
+			]
+		},
+		{
+			"id": "8229ad9c-8371-466c-9d72-a59f681af59a",
+			"name": "list trx ids",
+			"url": "https://blockstream.info/liquid/api/block/4f6ea38adce3e8cc2e4c22497327a63be24867b3ccb49ccd1faa8c717e4c2119/txids",
+			"time": 233,
+			"responseCode": {
+				"code": 200,
+				"name": "OK"
+			},
+			"tests": {},
+			"testPassFailCounts": {},
+			"times": [
+				233
+			],
+			"allTests": [
+				{}
+			]
+		},
+		{
+			"id": "53cfd3c0-e361-47d9-9913-44a097c57ff4",
+			"name": "get trx details",
+			"url": "https://blockstream.info/liquid/api/tx/8de0de1561809ad5f691126c4d176b07b8e63d83e4451de2522b5f7801d86cb7",
+			"time": 238,
+			"responseCode": {
+				"code": 200,
+				"name": "OK"
+			},
+			"tests": {},
+			"testPassFailCounts": {},
+			"times": [
+				238
+			],
+			"allTests": [
+				{}
+			]
+		},
+		{
+			"id": "a48d0687-4ead-4f6e-90b7-e4384b47a7ef",
+			"name": "get trx confirmation status",
+			"url": "https://blockstream.info/liquid/api/tx/8de0de1561809ad5f691126c4d176b07b8e63d83e4451de2522b5f7801d86cb7/status",
+			"time": 230,
+			"responseCode": {
+				"code": 200,
+				"name": "OK"
+			},
+			"tests": {},
+			"testPassFailCounts": {},
+			"times": [
+				230
+			],
+			"allTests": [
+				{}
+			]
+		},
+		{
+			"id": "54208f0d-e84b-4037-bbf0-b995fd6cc2ac",
+			"name": "invalid block height",
+			"url": "https://blockstream.info/liquid/api//block-height/K0000939233",
+			"time": 228,
+			"responseCode": {
+				"code": 400,
+				"name": "Bad Request"
+			},
+			"tests": {},
+			"testPassFailCounts": {},
+			"times": [
+				228
+			],
+			"allTests": [
+				{}
+			]
+		},
+		{
+			"id": "553e3fc4-c6ce-480e-b9e1-13ef2c11a6d5",
+			"name": "malformed block hash",
+			"url": "https://blockstream.info/liquid/api/block/0000000000000000000000000000000000000000000000000000000000000000",
+			"time": 242,
+			"responseCode": {
+				"code": 404,
+				"name": "Not Found"
+			},
+			"tests": {},
+			"testPassFailCounts": {},
+			"times": [
+				242
+			],
+			"allTests": [
+				{}
+			]
+		},
+		{
+			"id": "74c03639-19a1-43bb-b005-1e0c62807d48",
+			"name": "valid-format but non existent block hash",
+			"url": "https://blockstream.info/liquid/api/block/%7B%7Bnon_existent_hash%7D%7D",
+			"time": 237,
+			"responseCode": {
+				"code": 400,
+				"name": "Bad Request"
+			},
+			"tests": {},
+			"testPassFailCounts": {},
+			"times": [
+				237
+			],
+			"allTests": [
+				{}
+			]
+		},
+		{
+			"id": "426970e6-40e7-4e21-a4f3-f5ef63321ad3",
+			"name": "malformed trx id details",
+			"url": "https://blockstream.info/liquid/api/tx/5ce71ca4d9d674cd27e33fda434914fc84f8390ae79c578989b3e6b95f7c99ku",
+			"time": 243,
+			"responseCode": {
+				"code": 400,
+				"name": "Bad Request"
+			},
+			"tests": {},
+			"testPassFailCounts": {},
+			"times": [
+				243
+			],
+			"allTests": [
+				{}
+			]
+		}
+	],
+	"count": 1,
+	"totalTime": 2865,
+	"collection": {
+		"requests": [
+			{
+				"id": "68ea9caf-29e8-496a-866c-4b926809e922",
+				"method": "GET"
+			},
+			{
+				"id": "7087c128-7293-4e3f-8ba7-3ed6f040cfa2",
+				"method": "GET"
+			},
+			{
+				"id": "d676b6fa-21d7-47d7-bd53-ec0c633481b2",
+				"method": "GET"
+			},
+			{
+				"id": "8229ad9c-8371-466c-9d72-a59f681af59a",
+				"method": "GET"
+			},
+			{
+				"id": "53cfd3c0-e361-47d9-9913-44a097c57ff4",
+				"method": "GET"
+			},
+			{
+				"id": "a48d0687-4ead-4f6e-90b7-e4384b47a7ef",
+				"method": "GET"
+			},
+			{
+				"id": "54208f0d-e84b-4037-bbf0-b995fd6cc2ac",
+				"method": "GET"
+			},
+			{
+				"id": "553e3fc4-c6ce-480e-b9e1-13ef2c11a6d5",
+				"method": "GET"
+			},
+			{
+				"id": "74c03639-19a1-43bb-b005-1e0c62807d48",
+				"method": "GET"
+			},
+			{
+				"id": "426970e6-40e7-4e21-a4f3-f5ef63321ad3",
+				"method": "GET"
+			}
+		]
+	}
+}

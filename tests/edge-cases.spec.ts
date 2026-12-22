@@ -1,5 +1,5 @@
 import { expect, test } from '@playwright/test';
-import { getResponse } from '../src/apiClient';
+import { getResponse } from '../src/api/api-client';
 
 test('rejects a malformed block hash', async ({ request }) => {
   const malformedHash = 'not-a-valid-block-hash';

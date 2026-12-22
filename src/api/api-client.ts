@@ -1,5 +1,5 @@
 import type { APIRequestContext, APIResponse } from '@playwright/test';
-import { requestTimeoutMs } from './config';
+import { requestTimeoutMs } from '../config/config';
 
 /** Send a GET request and fail with endpoint and response details on bad status. */
 export async function getResponse(
