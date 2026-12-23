@@ -105,7 +105,7 @@ Pushes and pull requests run dependency installation and TypeScript typechecking
 
 ## Latest execution
 
-The last completed full run had **10 passed, 0 failed, 0 skipped**. Its timestamp and timezone were not recorded. Since the latest test updates, TypeScript typechecking and the focused transaction test have passed; the full 10-test suite has not been rerun.
+The full Playwright suite has been rerun and passed: **10 passed, 0 failed, 0 skipped**. The saved Playwright run marker reports `status: passed` with no failed tests. The HTML report was generated on **23 Dec 2026 at 10:43:48 +06:00 (Dhaka)**; the saved report does not preserve the exact test start or end time.
 
 ## Manual exploration
 
@@ -113,11 +113,8 @@ The last completed full run had **10 passed, 0 failed, 0 skipped**. Its timestam
 - [Latest Postman run export](Liquid%20Esplora.postman_test_run.json)
 - [Postman collection export](Liquid%20Esplora.postman_collection.json)
 
-The latest Postman run contains 10 requests: six returned 200, three returned 400, and one returned 404. The run export has no response bodies. The note records that the all-zero hash returned 404, while the separate missing-resource request used an unresolved placeholder and returned 400.
+The latest Postman run contains 10 requests: six returned 200, three returned 400, and one returned 404. It follows the assignment’s fixed block height `3000009` and supplied transaction ID. Saved collection Examples show the three-item txid list, confidential and explicit output forms, confirmation details, and the malformed/missing response bodies. The run export itself has no response bodies.
 
-## Limitations
-
-Live tests depend on the public Liquid API and do not retry requests. The project does not unblind confidential outputs or verify cryptographic proofs. 
 
 ## Reused code and AI assistance
 

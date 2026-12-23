@@ -134,14 +134,14 @@
         "method": "GET",
         "header": [],
         "url": {
-          "raw": "{{base_url}}//block-height/{{latest_height}}",
+          "raw": "{{base_url}}//block-height/{{given_height}}",
           "host": [
             "{{base_url}}"
           ],
           "path": [
             "",
             "block-height",
-            "{{latest_height}}"
+            "{{given_height}}"
           ]
         }
       },
@@ -152,14 +152,14 @@
             "method": "GET",
             "header": [],
             "url": {
-              "raw": "{{base_url}}//block-height/{{latest_height}}",
+              "raw": "{{base_url}}//block-height/{{given_height}}",
               "host": [
                 "{{base_url}}"
               ],
               "path": [
                 "",
                 "block-height",
-                "{{latest_height}}"
+                "{{given_height}}"
               ]
             }
           },
@@ -169,7 +169,7 @@
           "header": [
             {
               "key": "Date",
-              "value": "Tue, 22 Dec 2026 17:16:04 GMT"
+              "value": "Wed, 23 Dec 2026 08:17:30 GMT"
             },
             {
               "key": "Content-Type",
@@ -189,7 +189,7 @@
             },
             {
               "key": "cache-control",
-              "value": "public, max-age=10"
+              "value": "public, max-age=157784630"
             },
             {
               "key": "Access-Control-Allow-Origin",
@@ -229,92 +229,7 @@
             }
           ],
           "cookie": [],
-          "body": "32bc86626b8dead11db1242ed137665da346febd12d24c0e5aa69f15448026d4"
-        },
-        {
-          "name": "hash of the liquid block at given height",
-          "originalRequest": {
-            "method": "GET",
-            "header": [],
-            "url": {
-              "raw": "{{base_url}}//block-height/{{latest_height}}",
-              "host": [
-                "{{base_url}}"
-              ],
-              "path": [
-                "",
-                "block-height",
-                "{{latest_height}}"
-              ]
-            }
-          },
-          "status": "OK",
-          "code": 200,
-          "_postman_previewlanguage": null,
-          "header": [
-            {
-              "key": "Date",
-              "value": "Tue, 22 Dec 2026 18:43:35 GMT"
-            },
-            {
-              "key": "Content-Type",
-              "value": "text/plain"
-            },
-            {
-              "key": "Transfer-Encoding",
-              "value": "chunked"
-            },
-            {
-              "key": "Connection",
-              "value": "keep-alive"
-            },
-            {
-              "key": "Vary",
-              "value": "Accept-Encoding"
-            },
-            {
-              "key": "cache-control",
-              "value": "public, max-age=10"
-            },
-            {
-              "key": "Access-Control-Allow-Origin",
-              "value": "*"
-            },
-            {
-              "key": "Access-Control-Expose-Headers",
-              "value": "x-total-results"
-            },
-            {
-              "key": "X-Frame-Options",
-              "value": "SAMEORIGIN"
-            },
-            {
-              "key": "Content-Security-Policy",
-              "value": "default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; img-src 'self' data:; style-src 'self' 'sha256-ZTGYN8gIWBWD6GuMfqbmApyOlBlmXCoO9Per/zOEiPc='; font-src 'self' data:; object-src 'none'"
-            },
-            {
-              "key": "Strict-Transport-Security",
-              "value": "max-age=31536000; includeSubDomains"
-            },
-            {
-              "key": "X-Content-Type-Options",
-              "value": "nosniff"
-            },
-            {
-              "key": "Referrer-Policy",
-              "value": "no-referrer"
-            },
-            {
-              "key": "X-Cache-Status",
-              "value": "MISS"
-            },
-            {
-              "key": "Content-Encoding",
-              "value": "gzip"
-            }
-          ],
-          "cookie": [],
-          "body": "e83438e6708ee402c8ad30cf2f942308b7e956e121db0de091917b78cfdb25ca"
+          "body": "641d48c6cb93500d1773a8ceb9bdf6766aa921a43b30e77cacd01bf3cde97e78"
         }
       ]
     },
@@ -357,7 +272,333 @@
           "header": [
             {
               "key": "Date",
-              "value": "Tue, 22 Dec 2026 18:43:56 GMT"
+              "value": "Wed, 23 Dec 2026 08:19:24 GMT"
+            },
+            {
+              "key": "Content-Type",
+              "value": "application/json"
+            },
+            {
+              "key": "Transfer-Encoding",
+              "value": "chunked"
+            },
+            {
+              "key": "Connection",
+              "value": "keep-alive"
+            },
+            {
+              "key": "Vary",
+              "value": "Accept-Encoding"
+            },
+            {
+              "key": "cache-control",
+              "value": "public, max-age=157784630"
+            },
+            {
+              "key": "Access-Control-Allow-Origin",
+              "value": "*"
+            },
+            {
+              "key": "Access-Control-Expose-Headers",
+              "value": "x-total-results"
+            },
+            {
+              "key": "X-Frame-Options",
+              "value": "SAMEORIGIN"
+            },
+            {
+              "key": "Content-Security-Policy",
+              "value": "default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; img-src 'self' data:; style-src 'self' 'sha256-ZTGYN8gIWBWD6GuMfqbmApyOlBlmXCoO9Per/zOEiPc='; font-src 'self' data:; object-src 'none'"
+            },
+            {
+              "key": "Strict-Transport-Security",
+              "value": "max-age=31536000; includeSubDomains"
+            },
+            {
+              "key": "X-Content-Type-Options",
+              "value": "nosniff"
+            },
+            {
+              "key": "Referrer-Policy",
+              "value": "no-referrer"
+            },
+            {
+              "key": "X-Cache-Status",
+              "value": "MISS"
+            },
+            {
+              "key": "Content-Encoding",
+              "value": "gzip"
+            }
+          ],
+          "cookie": [],
+          "body": "{\n    \"id\": \"641d48c6cb93500d1773a8ceb9bdf6766aa921a43b30e77cacd01bf3cde97e78\",\n    \"height\": 3000009,\n    \"version\": 536870912,\n    \"timestamp\": 1724373967,\n    \"tx_count\": 3,\n    \"size\": 19718,\n    \"weight\": 27131,\n    \"merkle_root\": \"6bd3c2488d33636100f3e3c6e5db00568916eac34c013789edfff44670c37d9e\",\n    \"previousblockhash\": \"e7c5533db2a0146ba4c87d1b0288f6b94cb349043597bcdb08ba4c646f68868d\",\n    \"mediantime\": 1724373668,\n    \"ext\": {\n        \"current\": {\n            \"signblockscript\": \"002080d1b9d14b8e1b47b70f07e33a43e1efe7a985c683f1f19ddf4951b1d7c6d04c\",\n            \"signblock_witness_limit\": 1325,\n            \"elided_root\": \"0560eebb6723d8ebd57468c7f6994e29cc2931a08b03ff622517f3f13eaa4057\"\n        },\n        \"proposed\": {},\n        \"signblock_witness\": [\n            [],\n            [\n                48,\n                69,\n                2,\n                33,\n                0,\n                253,\n                243,\n                75,\n                63,\n                118,\n                93,\n                69,\n                220,\n                155,\n                196,\n                30,\n                159,\n                203,\n                15,\n                127,\n                73,\n                172,\n                195,\n                92,\n                163,\n                105,\n                126,\n                33,\n                122,\n                31,\n                12,\n                31,\n                211,\n                19,\n                187,\n                122,\n                122,\n                2,\n                32,\n                1,\n                239,\n                178,\n                157,\n                95,\n                20,\n                159,\n                213,\n                45,\n                230,\n                73,\n                158,\n                83,\n                6,\n                221,\n                41,\n                198,\n                16,\n                93,\n                125,\n                208,\n                97,\n                249,\n                54,\n                229,\n                149,\n                37,\n                166,\n                228,\n                154,\n                214,\n                39,\n                1\n            ],\n            [\n                48,\n                68,\n                2,\n                32,\n                125,\n                38,\n                38,\n                10,\n                219,\n                87,\n                88,\n                229,\n                48,\n                104,\n                152,\n                76,\n                29,\n                198,\n                149,\n                221,\n                232,\n                205,\n                244,\n                253,\n                197,\n                75,\n                87,\n                73,\n                52,\n                224,\n                77,\n                137,\n                198,\n                250,\n                47,\n                242,\n                2,\n                32,\n                36,\n                175,\n                139,\n                86,\n                88,\n                100,\n                193,\n                251,\n                103,\n                44,\n                230,\n                145,\n                139,\n                90,\n                27,\n                6,\n                53,\n                160,\n                226,\n                30,\n                185,\n                99,\n                132,\n                85,\n                93,\n                121,\n                102,\n                232,\n                56,\n                181,\n                153,\n                138,\n                1\n            ],\n            [\n                48,\n                68,\n                2,\n                32,\n                44,\n                57,\n                16,\n                16,\n                179,\n                210,\n                243,\n                70,\n                226,\n                167,\n                193,\n                132,\n                10,\n                203,\n                95,\n                230,\n                69,\n                11,\n                176,\n                39,\n                86,\n                66,\n                83,\n                176,\n                16,\n                23,\n                147,\n                239,\n                223,\n                148,\n                98,\n                15,\n                2,\n                32,\n                61,\n                171,\n                98,\n                148,\n                210,\n                59,\n                244,\n                181,\n                195,\n                195,\n                61,\n                154,\n                244,\n                56,\n                105,\n                166,\n                210,\n                181,\n                245,\n                250,\n                130,\n                76,\n                165,\n                208,\n                110,\n                161,\n                61,\n                166,\n                240,\n                98,\n                151,\n                242,\n                1\n            ],\n            [\n                48,\n                68,\n                2,\n                32,\n                18,\n                176,\n                8,\n                75,\n                83,\n                163,\n                139,\n                84,\n                154,\n                135,\n                121,\n                245,\n                14,\n                180,\n                192,\n                232,\n                85,\n                44,\n                173,\n                48,\n                93,\n                238,\n                253,\n                40,\n                8,\n                235,\n                200,\n                219,\n                231,\n                122,\n                216,\n                117,\n                2,\n                32,\n                78,\n                185,\n                147,\n                16,\n                73,\n                174,\n                148,\n                162,\n                58,\n                169,\n                74,\n                113,\n                107,\n                215,\n                123,\n                245,\n                190,\n                19,\n                232,\n                124,\n                125,\n                19,\n                120,\n                45,\n                93,\n                249,\n                77,\n                88,\n                30,\n                110,\n                53,\n                155,\n                1\n            ],\n            [\n                48,\n                69,\n                2,\n                33,\n                0,\n                247,\n                187,\n                78,\n                121,\n                105,\n                158,\n                148,\n                239,\n                28,\n                126,\n                242,\n                85,\n                16,\n                196,\n                1,\n                209,\n                224,\n                229,\n                187,\n                255,\n                79,\n                240,\n                198,\n                54,\n                121,\n                232,\n                94,\n                220,\n                191,\n                175,\n                67,\n                245,\n                2,\n                32,\n                73,\n                93,\n                245,\n                219,\n                11,\n                26,\n                236,\n                178,\n                189,\n                248,\n                128,\n                195,\n                17,\n                79,\n                204,\n                160,\n                201,\n                149,\n                60,\n                17,\n                208,\n                245,\n                16,\n                213,\n                78,\n                26,\n                215,\n                224,\n                252,\n                152,\n                81,\n                254,\n                1\n            ],\n            [\n                48,\n                68,\n                2,\n                32,\n                60,\n                164,\n                4,\n                209,\n                255,\n                132,\n                85,\n                143,\n                177,\n                120,\n                149,\n                66,\n                60,\n                31,\n                114,\n                82,\n                108,\n                134,\n                54,\n                89,\n                74,\n                120,\n                107,\n                237,\n                177,\n                126,\n                196,\n                90,\n                202,\n                246,\n                25,\n                250,\n                2,\n                32,\n                127,\n                240,\n                19,\n                188,\n                42,\n                118,\n                131,\n                5,\n                112,\n                63,\n                87,\n                15,\n                4,\n                184,\n                28,\n                174,\n                191,\n                33,\n                190,\n                189,\n                247,\n                20,\n                72,\n                211,\n                6,\n                164,\n                170,\n                192,\n                164,\n                6,\n                111,\n                247,\n                1\n            ],\n            [\n                48,\n                68,\n                2,\n                32,\n                17,\n                214,\n                74,\n                228,\n                101,\n                143,\n                66,\n                4,\n                10,\n                164,\n                173,\n                58,\n                222,\n                110,\n                90,\n                170,\n                9,\n                178,\n                167,\n                225,\n                83,\n                87,\n                83,\n                120,\n                129,\n                146,\n                50,\n                37,\n                15,\n                71,\n                13,\n                248,\n                2,\n                32,\n                33,\n                35,\n                107,\n                37,\n                15,\n                185,\n                60,\n                126,\n                35,\n                33,\n                241,\n                186,\n                28,\n                208,\n                160,\n                172,\n                230,\n                177,\n                144,\n                73,\n                164,\n                110,\n                89,\n                34,\n                198,\n                218,\n                183,\n                166,\n                91,\n                235,\n                104,\n                115,\n                1\n            ],\n            [\n                48,\n                69,\n                2,\n                33,\n                0,\n                178,\n                159,\n                200,\n                220,\n                178,\n                2,\n                146,\n                217,\n                13,\n                181,\n                193,\n                230,\n                11,\n                158,\n                34,\n                226,\n                82,\n                247,\n                10,\n                164,\n                66,\n                78,\n                243,\n                210,\n                103,\n                194,\n                113,\n                239,\n                251,\n                219,\n                253,\n                187,\n                2,\n                32,\n                64,\n                112,\n                132,\n                28,\n                118,\n                248,\n                223,\n                221,\n                247,\n                165,\n                209,\n                34,\n                110,\n                251,\n                118,\n                168,\n                197,\n                209,\n                66,\n                162,\n                12,\n                145,\n                157,\n                220,\n                218,\n                205,\n                225,\n                188,\n                109,\n                251,\n                58,\n                114,\n                1\n            ],\n            [\n                48,\n                68,\n                2,\n                32,\n                61,\n                179,\n                248,\n                82,\n                57,\n                104,\n                61,\n                140,\n                180,\n                235,\n                88,\n                4,\n                133,\n                110,\n                219,\n                165,\n                92,\n                227,\n                73,\n                234,\n                195,\n                223,\n                233,\n                96,\n                212,\n                111,\n                153,\n                131,\n                157,\n                232,\n                27,\n                178,\n                2,\n                32,\n                71,\n                26,\n                194,\n                134,\n                25,\n                23,\n                48,\n                89,\n                225,\n                40,\n                237,\n                120,\n                123,\n                243,\n                131,\n                191,\n                250,\n                72,\n                172,\n                154,\n                236,\n                223,\n                165,\n                49,\n                235,\n                250,\n                140,\n                254,\n                17,\n                123,\n                234,\n                106,\n                1\n            ],\n            [\n                48,\n                68,\n                2,\n                32,\n                52,\n                239,\n                56,\n                175,\n                2,\n                227,\n                186,\n                200,\n                198,\n                146,\n                121,\n                124,\n                157,\n                24,\n                76,\n                130,\n                156,\n                161,\n                46,\n                59,\n                92,\n                99,\n                169,\n                101,\n                48,\n                2,\n                28,\n                116,\n                160,\n                157,\n                183,\n                97,\n                2,\n                32,\n                50,\n                203,\n                113,\n                74,\n                60,\n                222,\n                57,\n                144,\n                255,\n                170,\n                4,\n                207,\n                78,\n                239,\n                66,\n                6,\n                240,\n                126,\n                52,\n                195,\n                81,\n                254,\n                4,\n                210,\n                224,\n                212,\n                91,\n                21,\n                182,\n                39,\n                112,\n                30,\n                1\n            ],\n            [\n                48,\n                68,\n                2,\n                32,\n                120,\n                156,\n                55,\n                4,\n                201,\n                205,\n                133,\n                144,\n                142,\n                33,\n                61,\n                220,\n                128,\n                238,\n                246,\n                208,\n                18,\n                94,\n                46,\n                192,\n                181,\n                237,\n                186,\n                186,\n                111,\n                240,\n                24,\n                95,\n                15,\n                171,\n                128,\n                67,\n                2,\n                32,\n                39,\n                186,\n                1,\n                139,\n                101,\n                76,\n                162,\n                249,\n                55,\n                152,\n                74,\n                153,\n                113,\n                211,\n                82,\n                128,\n                123,\n                60,\n                219,\n                79,\n                158,\n                160,\n                28,\n                89,\n                32,\n                50,\n                241,\n                69,\n                128,\n                204,\n                251,\n                182,\n                1\n            ],\n            [\n                91,\n                33,\n                2,\n                106,\n                42,\n                16,\n                110,\n                195,\n                44,\n                138,\n                30,\n                128,\n                82,\n                229,\n                208,\n                42,\n                123,\n                10,\n                21,\n                4,\n                35,\n                219,\n                217,\n                177,\n                22,\n                252,\n                72,\n                212,\n                102,\n                48,\n                255,\n                110,\n                106,\n                5,\n                185,\n                33,\n                3,\n                50,\n                107,\n                53,\n                111,\n                122,\n                213,\n                133,\n                86,\n                129,\n                90,\n                58,\n                178,\n                230,\n                6,\n                120,\n                155,\n                197,\n                181,\n                209,\n                12,\n                47,\n                56,\n                235,\n                199,\n                251,\n                76,\n                86,\n                146,\n                160,\n                211,\n                207,\n                160,\n                33,\n                2,\n                136,\n                139,\n                218,\n                83,\n                164,\n                36,\n                70,\n                107,\n                4,\n                81,\n                98,\n                125,\n                242,\n                32,\n                144,\n                20,\n                59,\n                191,\n                124,\n                6,\n                14,\n                158,\n                172,\n                177,\n                227,\n                132,\n                38,\n                246,\n                176,\n                127,\n                42,\n                225,\n                33,\n                2,\n                174,\n                232,\n                150,\n                113,\n                80,\n                222,\n                226,\n                32,\n                246,\n                19,\n                222,\n                59,\n                35,\n                147,\n                32,\n                53,\n                90,\n                73,\n                136,\n                8,\n                8,\n                74,\n                147,\n                234,\n                243,\n                154,\n                52,\n                220,\n                214,\n                32,\n                36,\n                133,\n                33,\n                2,\n                212,\n                110,\n                146,\n                89,\n                208,\n                160,\n                187,\n                43,\n                203,\n                196,\n                97,\n                163,\n                230,\n                143,\n                52,\n                173,\n                202,\n                39,\n                184,\n                208,\n                143,\n                190,\n                152,\n                88,\n                83,\n                153,\n                43,\n                75,\n                16,\n                78,\n                39,\n                65,\n                33,\n                2,\n                233,\n                148,\n                78,\n                53,\n                229,\n                117,\n                10,\n                182,\n                33,\n                224,\n                152,\n                20,\n                91,\n                142,\n                108,\n                243,\n                115,\n                194,\n                115,\n                183,\n                192,\n                71,\n                71,\n                209,\n                170,\n                2,\n                11,\n                224,\n                175,\n                64,\n                204,\n                214,\n                33,\n                2,\n                253,\n                73,\n                27,\n                80,\n                28,\n                217,\n                165,\n                198,\n                13,\n                152,\n                194,\n                125,\n                84,\n                221,\n                160,\n                174,\n                70,\n                167,\n                15,\n                52,\n                156,\n                62,\n                83,\n                55,\n                163,\n                57,\n                72,\n                7,\n                239,\n                234,\n                213,\n                59,\n                33,\n                3,\n                59,\n                66,\n                21,\n                102,\n                193,\n                36,\n                223,\n                222,\n                77,\n                185,\n                222,\n                254,\n                64,\n                132,\n                183,\n                170,\n                78,\n                127,\n                54,\n                116,\n                71,\n                88,\n                217,\n                40,\n                6,\n                184,\n                247,\n                44,\n                46,\n                148,\n                51,\n                9,\n                33,\n                3,\n                83,\n                220,\n                198,\n                180,\n                207,\n                106,\n                210,\n                138,\n                206,\n                183,\n                247,\n                178,\n                219,\n                146,\n                164,\n                191,\n                7,\n                172,\n                66,\n                211,\n                87,\n                173,\n                247,\n                86,\n                243,\n                236,\n                167,\n                144,\n                102,\n                67,\n                20,\n                182,\n                33,\n                3,\n                127,\n                85,\n                152,\n                10,\n                240,\n                69,\n                94,\n                79,\n                181,\n                90,\n                173,\n                155,\n                133,\n                165,\n                80,\n                104,\n                187,\n                109,\n                196,\n                116,\n                14,\n                168,\n                114,\n                118,\n                220,\n                105,\n                63,\n                69,\n                152,\n                219,\n                69,\n                250,\n                33,\n                3,\n                132,\n                0,\n                29,\n                170,\n                136,\n                218,\n                189,\n                35,\n                219,\n                135,\n                141,\n                187,\n                28,\n                229,\n                180,\n                194,\n                165,\n                250,\n                114,\n                195,\n                17,\n                62,\n                53,\n                20,\n                191,\n                96,\n                35,\n                37,\n                208,\n                195,\n                123,\n                142,\n                33,\n                3,\n                144,\n                86,\n                208,\n                137,\n                242,\n                254,\n                114,\n                219,\n                192,\n                161,\n                71,\n                128,\n                180,\n                99,\n                91,\n                13,\n                200,\n                161,\n                180,\n                11,\n                122,\n                89,\n                16,\n                99,\n                37,\n                221,\n                27,\n                196,\n                92,\n                199,\n                4,\n                147,\n                33,\n                3,\n                151,\n                171,\n                142,\n                167,\n                176,\n                191,\n                133,\n                188,\n                127,\n                197,\n                107,\n                178,\n                123,\n                248,\n                94,\n                117,\n                80,\n                46,\n                148,\n                231,\n                106,\n                103,\n                129,\n                196,\n                9,\n                243,\n                242,\n                236,\n                61,\n                17,\n                34,\n                25,\n                33,\n                3,\n                176,\n                14,\n                59,\n                91,\n                119,\n                136,\n                75,\n                243,\n                202,\n                226,\n                4,\n                196,\n                180,\n                234,\n                192,\n                3,\n                96,\n                29,\n                167,\n                95,\n                150,\n                152,\n                47,\n                252,\n                179,\n                220,\n                178,\n                156,\n                94,\n                228,\n                25,\n                185,\n                33,\n                3,\n                193,\n                243,\n                192,\n                135,\n                76,\n                254,\n                52,\n                184,\n                19,\n                26,\n                243,\n                70,\n                153,\n                88,\n                154,\n                172,\n                236,\n                64,\n                147,\n                57,\n                151,\n                57,\n                174,\n                53,\n                46,\n                138,\n                70,\n                248,\n                10,\n                111,\n                104,\n                55,\n                95,\n                174\n            ]\n        ]\n    }\n}"
+        }
+      ]
+    },
+    {
+      "name": "list trx ids",
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "const txids = pm.response.json();",
+              "pm.collectionVariables.set(\"txids\", JSON.stringify(txids));",
+              "txids.forEach((id, i) => pm.collectionVariables.set(\"txid_\" + (i + 1), id));"
+            ]
+          }
+        }
+      ],
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{base_url}}/block/{{block_hash}}/txids",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "block",
+            "{{block_hash}}",
+            "txids"
+          ]
+        }
+      },
+      "response": [
+        {
+          "name": "list trx ids",
+          "originalRequest": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{base_url}}/block/{{block_hash}}/txids",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "block",
+                "{{block_hash}}",
+                "txids"
+              ]
+            }
+          },
+          "status": "OK",
+          "code": 200,
+          "_postman_previewlanguage": null,
+          "header": [
+            {
+              "key": "Date",
+              "value": "Wed, 23 Dec 2026 08:19:58 GMT"
+            },
+            {
+              "key": "Content-Type",
+              "value": "application/json"
+            },
+            {
+              "key": "Transfer-Encoding",
+              "value": "chunked"
+            },
+            {
+              "key": "Connection",
+              "value": "keep-alive"
+            },
+            {
+              "key": "Vary",
+              "value": "Accept-Encoding"
+            },
+            {
+              "key": "cache-control",
+              "value": "public, max-age=157784630"
+            },
+            {
+              "key": "Access-Control-Allow-Origin",
+              "value": "*"
+            },
+            {
+              "key": "Access-Control-Expose-Headers",
+              "value": "x-total-results"
+            },
+            {
+              "key": "X-Frame-Options",
+              "value": "SAMEORIGIN"
+            },
+            {
+              "key": "Content-Security-Policy",
+              "value": "default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; img-src 'self' data:; style-src 'self' 'sha256-ZTGYN8gIWBWD6GuMfqbmApyOlBlmXCoO9Per/zOEiPc='; font-src 'self' data:; object-src 'none'"
+            },
+            {
+              "key": "Strict-Transport-Security",
+              "value": "max-age=31536000; includeSubDomains"
+            },
+            {
+              "key": "X-Content-Type-Options",
+              "value": "nosniff"
+            },
+            {
+              "key": "Referrer-Policy",
+              "value": "no-referrer"
+            },
+            {
+              "key": "X-Cache-Status",
+              "value": "MISS"
+            },
+            {
+              "key": "Content-Encoding",
+              "value": "gzip"
+            }
+          ],
+          "cookie": [],
+          "body": "[\n    \"c7a70320b88100268295ed90b484644e34c232528385e537c6d1eb8262ba0da6\",\n    \"5ce71ca4d9d674cd27e33fda434914fc84f8390ae79c578989b3e6b95f7c94b7\",\n    \"8b323c5f9945c3ab98e23226b54a834104db0bcedaba6bd84f4045e845be83e2\"\n]"
+        }
+      ]
+    },
+    {
+      "name": "get trx details",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{base_url}}/tx/{{txid_2}}",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "tx",
+            "{{txid_2}}"
+          ]
+        }
+      },
+      "response": [
+        {
+          "name": "get trx details",
+          "originalRequest": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{base_url}}/tx/{{txid_2}}",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "tx",
+                "{{txid_2}}"
+              ]
+            }
+          },
+          "status": "OK",
+          "code": 200,
+          "_postman_previewlanguage": null,
+          "header": [
+            {
+              "key": "Date",
+              "value": "Wed, 23 Dec 2026 08:20:26 GMT"
+            },
+            {
+              "key": "Content-Type",
+              "value": "application/json"
+            },
+            {
+              "key": "Transfer-Encoding",
+              "value": "chunked"
+            },
+            {
+              "key": "Connection",
+              "value": "keep-alive"
+            },
+            {
+              "key": "Vary",
+              "value": "Accept-Encoding"
+            },
+            {
+              "key": "cache-control",
+              "value": "public, max-age=157784630"
+            },
+            {
+              "key": "Access-Control-Allow-Origin",
+              "value": "*"
+            },
+            {
+              "key": "Access-Control-Expose-Headers",
+              "value": "x-total-results"
+            },
+            {
+              "key": "X-Frame-Options",
+              "value": "SAMEORIGIN"
+            },
+            {
+              "key": "Content-Security-Policy",
+              "value": "default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; img-src 'self' data:; style-src 'self' 'sha256-ZTGYN8gIWBWD6GuMfqbmApyOlBlmXCoO9Per/zOEiPc='; font-src 'self' data:; object-src 'none'"
+            },
+            {
+              "key": "Strict-Transport-Security",
+              "value": "max-age=31536000; includeSubDomains"
+            },
+            {
+              "key": "X-Content-Type-Options",
+              "value": "nosniff"
+            },
+            {
+              "key": "Referrer-Policy",
+              "value": "no-referrer"
+            },
+            {
+              "key": "X-Cache-Status",
+              "value": "MISS"
+            },
+            {
+              "key": "Content-Encoding",
+              "value": "gzip"
+            }
+          ],
+          "cookie": [],
+          "body": "{\n    \"txid\": \"5ce71ca4d9d674cd27e33fda434914fc84f8390ae79c578989b3e6b95f7c94b7\",\n    \"version\": 2,\n    \"locktime\": 3000007,\n    \"vin\": [\n        {\n            \"txid\": \"8cb6457e4057173a0bf402622b817532b0dc572f931717e91d94275cae3a9151\",\n            \"vout\": 0,\n            \"prevout\": {\n                \"scriptpubkey\": \"0014cfced498efd7fb537faf8f208834131f2455b675\",\n                \"scriptpubkey_asm\": \"OP_0 OP_PUSHBYTES_20 cfced498efd7fb537faf8f208834131f2455b675\",\n                \"scriptpubkey_type\": \"v0_p2wpkh\",\n                \"scriptpubkey_address\": \"ex1qel8dfx806la4xla03usgsdqnruj9tdn455v69z\",\n                \"valuecommitment\": \"08e86a8cb8c98541d423a8208a9aefc221b66128b16df70cc8aed958c004edd83f\",\n                \"assetcommitment\": \"0ac280c777895c401e8e6d99de4ba0f9b4e08457b093a84a5eff2058f5982ebec3\"\n            },\n            \"scriptsig\": \"\",\n            \"scriptsig_asm\": \"\",\n            \"witness\": [\n                \"3044022055fc30b9c91e188e7b6f1aab84c32655f5b150e138f353269b40dd1cec50df3b022049e329df6b8df83c0d7fac0e86c53e3693614c774071784d33e52095f0e1240401\",\n                \"0328c1392ab2e16d8c4e0ecf356481b1e865363bd67da91ae71ae3c38c3c0a8457\"\n            ],\n            \"is_coinbase\": false,\n            \"sequence\": 4294967293,\n            \"is_pegin\": false\n        }\n    ],\n    \"vout\": [\n        {\n            \"scriptpubkey\": \"001441e4a2a03da8cc6fa1522bef6ba30dd382335ca3\",\n            \"scriptpubkey_asm\": \"OP_0 OP_PUSHBYTES_20 41e4a2a03da8cc6fa1522bef6ba30dd382335ca3\",\n            \"scriptpubkey_type\": \"v0_p2wpkh\",\n            \"scriptpubkey_address\": \"ex1qg8j29gpa4rxxlg2j90hkhgcd6wprxh9r6e04k5\",\n            \"valuecommitment\": \"089a0ddc3dc1e91a36f3998cc319a1fc67e0f916ac3f1d6e428100569f16bb791c\",\n            \"assetcommitment\": \"0a96405ac0008b6de877506b9d91cde9af8bed969548ffe3a6e933ce4ee82a09fc\"\n        },\n        {\n            \"scriptpubkey\": \"a9143297bff01d403c42ddc979a29297ecebeffd2dcb87\",\n            \"scriptpubkey_asm\": \"OP_HASH160 OP_PUSHBYTES_20 3297bff01d403c42ddc979a29297ecebeffd2dcb OP_EQUAL\",\n            \"scriptpubkey_type\": \"p2sh\",\n            \"scriptpubkey_address\": \"Gmo2yau2xrVyQmP1kTJuHDTF2MkZZmFFy6\",\n            \"valuecommitment\": \"0832f13fe1df0121db0052b040a57409cf2d14768fcfa8ab59eb182892b92e9b76\",\n            \"assetcommitment\": \"0ad600abef935cba398689ad7339747e0e8d1207a3f8d15d073c09042bed7ef5dd\"\n        },\n        {\n            \"scriptpubkey\": \"\",\n            \"scriptpubkey_asm\": \"\",\n            \"scriptpubkey_type\": \"fee\",\n            \"value\": 249,\n            \"asset\": \"6f0279e9ed041c3d710a9f57d0c02928416460c4b722ae3457a11eec381c526d\"\n        }\n    ],\n    \"size\": 8943,\n    \"weight\": 9966,\n    \"fee\": 249,\n    \"status\": {\n        \"confirmed\": true,\n        \"block_height\": 3000009,\n        \"block_hash\": \"641d48c6cb93500d1773a8ceb9bdf6766aa921a43b30e77cacd01bf3cde97e78\",\n        \"block_time\": 1724373967\n    }\n}"
+        }
+      ]
+    },
+    {
+      "name": "get trx confirmation status",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{base_url}}/tx/{{txid_2}}/status",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "tx",
+            "{{txid_2}}",
+            "status"
+          ]
+        }
+      },
+      "response": [
+        {
+          "name": "get trx confirmation status",
+          "originalRequest": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{base_url}}/tx/{{txid_2}}/status",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "tx",
+                "{{txid_2}}",
+                "status"
+              ]
+            }
+          },
+          "status": "OK",
+          "code": 200,
+          "_postman_previewlanguage": null,
+          "header": [
+            {
+              "key": "Date",
+              "value": "Wed, 23 Dec 2026 08:20:53 GMT"
             },
             {
               "key": "Content-Type",
@@ -417,333 +658,7 @@
             }
           ],
           "cookie": [],
-          "body": "{\n    \"id\": \"e83438e6708ee402c8ad30cf2f942308b7e956e121db0de091917b78cfdb25ca\",\n    \"height\": 4199923,\n    \"version\": 536870912,\n    \"timestamp\": 1797964990,\n    \"tx_count\": 5,\n    \"size\": 108002,\n    \"weight\": 151934,\n    \"merkle_root\": \"742623dff6bc85982d81af489d9aa34e6236b7a87fa563e4d6b94f44ffcd9e3b\",\n    \"previousblockhash\": \"c173df9b4ee9b03ba916d46ef46b117469fd530e1c78bfcc61adc355c457beca\",\n    \"mediantime\": 1797964690,\n    \"ext\": {\n        \"current\": {\n            \"signblockscript\": \"00207f1a37f651f3cdae15be58ecca344c4c424d3ac250e00452bdb16a9777e6be74\",\n            \"signblock_witness_limit\": 1325,\n            \"elided_root\": \"a7d990f256077b92d2f4cd50c1c1d1e9c864cb20bb1bf5db6ad381f6cf457518\"\n        },\n        \"proposed\": {},\n        \"signblock_witness\": [\n            [],\n            [\n                48,\n                68,\n                2,\n                32,\n                104,\n                227,\n                122,\n                120,\n                118,\n                214,\n                156,\n                169,\n                46,\n                74,\n                249,\n                250,\n                244,\n                67,\n                147,\n                36,\n                16,\n                31,\n                187,\n                29,\n                158,\n                28,\n                47,\n                219,\n                200,\n                181,\n                211,\n                160,\n                46,\n                97,\n                200,\n                255,\n                2,\n                32,\n                28,\n                222,\n                70,\n                17,\n                13,\n                37,\n                147,\n                93,\n                106,\n                243,\n                209,\n                32,\n                193,\n                222,\n                9,\n                32,\n                20,\n                196,\n                238,\n                125,\n                101,\n                60,\n                237,\n                146,\n                169,\n                255,\n                168,\n                248,\n                62,\n                74,\n                21,\n                195,\n                1\n            ],\n            [\n                48,\n                68,\n                2,\n                32,\n                122,\n                95,\n                63,\n                248,\n                4,\n                205,\n                161,\n                40,\n                203,\n                215,\n                29,\n                21,\n                111,\n                161,\n                221,\n                21,\n                211,\n                146,\n                249,\n                244,\n                87,\n                112,\n                246,\n                228,\n                104,\n                178,\n                60,\n                7,\n                117,\n                162,\n                36,\n                35,\n                2,\n                32,\n                30,\n                177,\n                79,\n                28,\n                143,\n                166,\n                162,\n                41,\n                157,\n                38,\n                81,\n                124,\n                184,\n                232,\n                142,\n                71,\n                80,\n                176,\n                205,\n                46,\n                68,\n                247,\n                179,\n                111,\n                244,\n                106,\n                163,\n                169,\n                56,\n                91,\n                58,\n                158,\n                1\n            ],\n            [\n                48,\n                68,\n                2,\n                32,\n                29,\n                59,\n                188,\n                19,\n                153,\n                220,\n                19,\n                50,\n                19,\n                30,\n                242,\n                12,\n                199,\n                71,\n                17,\n                40,\n                176,\n                159,\n                148,\n                33,\n                176,\n                91,\n                107,\n                36,\n                171,\n                232,\n                224,\n                72,\n                174,\n                95,\n                156,\n                224,\n                2,\n                32,\n                41,\n                154,\n                186,\n                164,\n                152,\n                208,\n                76,\n                138,\n                88,\n                132,\n                55,\n                199,\n                20,\n                208,\n                28,\n                27,\n                56,\n                5,\n                113,\n                150,\n                154,\n                43,\n                33,\n                126,\n                52,\n                74,\n                177,\n                106,\n                149,\n                0,\n                63,\n                48,\n                1\n            ],\n            [\n                48,\n                69,\n                2,\n                33,\n                0,\n                169,\n                10,\n                110,\n                148,\n                244,\n                142,\n                69,\n                197,\n                35,\n                139,\n                114,\n                153,\n                161,\n                139,\n                249,\n                64,\n                44,\n                208,\n                232,\n                99,\n                139,\n                95,\n                150,\n                31,\n                155,\n                89,\n                195,\n                209,\n                243,\n                54,\n                112,\n                160,\n                2,\n                32,\n                85,\n                157,\n                110,\n                93,\n                58,\n                115,\n                169,\n                58,\n                166,\n                206,\n                145,\n                144,\n                249,\n                34,\n                230,\n                6,\n                129,\n                144,\n                14,\n                204,\n                201,\n                131,\n                75,\n                172,\n                105,\n                20,\n                248,\n                114,\n                121,\n                28,\n                134,\n                34,\n                1\n            ],\n            [\n                48,\n                69,\n                2,\n                33,\n                0,\n                201,\n                238,\n                56,\n                27,\n                149,\n                93,\n                102,\n                126,\n                110,\n                251,\n                75,\n                250,\n                156,\n                11,\n                72,\n                143,\n                77,\n                240,\n                248,\n                35,\n                116,\n                80,\n                68,\n                0,\n                206,\n                56,\n                42,\n                14,\n                127,\n                209,\n                111,\n                51,\n                2,\n                32,\n                40,\n                157,\n                210,\n                164,\n                40,\n                245,\n                127,\n                2,\n                184,\n                156,\n                6,\n                137,\n                220,\n                164,\n                219,\n                254,\n                189,\n                122,\n                21,\n                117,\n                163,\n                102,\n                149,\n                110,\n                80,\n                251,\n                226,\n                248,\n                116,\n                167,\n                105,\n                70,\n                1\n            ],\n            [\n                48,\n                68,\n                2,\n                32,\n                21,\n                219,\n                20,\n                59,\n                252,\n                67,\n                182,\n                151,\n                254,\n                196,\n                97,\n                80,\n                106,\n                43,\n                46,\n                69,\n                73,\n                34,\n                83,\n                169,\n                140,\n                224,\n                120,\n                144,\n                174,\n                9,\n                20,\n                78,\n                23,\n                106,\n                185,\n                97,\n                2,\n                32,\n                111,\n                39,\n                205,\n                234,\n                202,\n                48,\n                217,\n                6,\n                132,\n                169,\n                51,\n                255,\n                204,\n                0,\n                170,\n                42,\n                162,\n                27,\n                56,\n                104,\n                173,\n                129,\n                230,\n                32,\n                76,\n                41,\n                67,\n                144,\n                96,\n                247,\n                95,\n                41,\n                1\n            ],\n            [\n                48,\n                68,\n                2,\n                32,\n                108,\n                108,\n                168,\n                203,\n                99,\n                113,\n                224,\n                86,\n                148,\n                168,\n                183,\n                161,\n                124,\n                95,\n                167,\n                138,\n                225,\n                92,\n                128,\n                36,\n                72,\n                238,\n                114,\n                108,\n                107,\n                118,\n                120,\n                33,\n                190,\n                34,\n                9,\n                245,\n                2,\n                32,\n                60,\n                48,\n                120,\n                6,\n                38,\n                95,\n                100,\n                145,\n                106,\n                153,\n                33,\n                11,\n                108,\n                59,\n                116,\n                242,\n                77,\n                41,\n                233,\n                157,\n                223,\n                129,\n                131,\n                19,\n                247,\n                75,\n                132,\n                165,\n                114,\n                153,\n                34,\n                194,\n                1\n            ],\n            [\n                48,\n                68,\n                2,\n                32,\n                5,\n                56,\n                90,\n                88,\n                173,\n                84,\n                130,\n                57,\n                45,\n                32,\n                97,\n                42,\n                251,\n                220,\n                11,\n                97,\n                71,\n                168,\n                149,\n                101,\n                90,\n                185,\n                173,\n                131,\n                240,\n                115,\n                85,\n                6,\n                147,\n                89,\n                124,\n                72,\n                2,\n                32,\n                34,\n                188,\n                89,\n                116,\n                112,\n                202,\n                137,\n                219,\n                37,\n                201,\n                235,\n                10,\n                208,\n                68,\n                136,\n                235,\n                152,\n                219,\n                191,\n                0,\n                6,\n                36,\n                199,\n                183,\n                121,\n                129,\n                165,\n                138,\n                229,\n                106,\n                152,\n                74,\n                1\n            ],\n            [\n                48,\n                69,\n                2,\n                33,\n                0,\n                237,\n                33,\n                171,\n                97,\n                144,\n                150,\n                110,\n                48,\n                122,\n                43,\n                132,\n                81,\n                61,\n                158,\n                253,\n                111,\n                112,\n                61,\n                111,\n                232,\n                59,\n                40,\n                212,\n                117,\n                75,\n                76,\n                231,\n                21,\n                162,\n                177,\n                198,\n                180,\n                2,\n                32,\n                75,\n                102,\n                68,\n                218,\n                234,\n                169,\n                240,\n                75,\n                146,\n                130,\n                94,\n                181,\n                194,\n                223,\n                85,\n                63,\n                199,\n                36,\n                87,\n                4,\n                235,\n                25,\n                222,\n                128,\n                83,\n                44,\n                76,\n                86,\n                69,\n                148,\n                183,\n                223,\n                1\n            ],\n            [\n                48,\n                68,\n                2,\n                32,\n                21,\n                199,\n                34,\n                230,\n                176,\n                71,\n                37,\n                8,\n                51,\n                10,\n                78,\n                50,\n                167,\n                90,\n                201,\n                230,\n                202,\n                198,\n                210,\n                21,\n                162,\n                62,\n                63,\n                143,\n                170,\n                19,\n                166,\n                60,\n                231,\n                45,\n                107,\n                120,\n                2,\n                32,\n                79,\n                69,\n                224,\n                178,\n                108,\n                101,\n                156,\n                20,\n                151,\n                200,\n                142,\n                71,\n                6,\n                84,\n                19,\n                210,\n                74,\n                235,\n                32,\n                8,\n                42,\n                127,\n                168,\n                14,\n                206,\n                132,\n                100,\n                159,\n                168,\n                26,\n                26,\n                124,\n                1\n            ],\n            [\n                48,\n                68,\n                2,\n                32,\n                31,\n                149,\n                200,\n                183,\n                161,\n                43,\n                30,\n                110,\n                187,\n                174,\n                212,\n                207,\n                92,\n                224,\n                86,\n                37,\n                252,\n                195,\n                67,\n                104,\n                111,\n                226,\n                183,\n                24,\n                164,\n                233,\n                242,\n                97,\n                197,\n                34,\n                49,\n                38,\n                2,\n                32,\n                38,\n                52,\n                28,\n                44,\n                13,\n                229,\n                246,\n                76,\n                164,\n                58,\n                95,\n                85,\n                6,\n                171,\n                14,\n                69,\n                74,\n                42,\n                156,\n                112,\n                62,\n                157,\n                93,\n                183,\n                137,\n                223,\n                212,\n                61,\n                250,\n                90,\n                94,\n                206,\n                1\n            ],\n            [\n                91,\n                33,\n                2,\n                106,\n                42,\n                16,\n                110,\n                195,\n                44,\n                138,\n                30,\n                128,\n                82,\n                229,\n                208,\n                42,\n                123,\n                10,\n                21,\n                4,\n                35,\n                219,\n                217,\n                177,\n                22,\n                252,\n                72,\n                212,\n                102,\n                48,\n                255,\n                110,\n                106,\n                5,\n                185,\n                33,\n                3,\n                50,\n                107,\n                53,\n                111,\n                122,\n                213,\n                133,\n                86,\n                129,\n                90,\n                58,\n                178,\n                230,\n                6,\n                120,\n                155,\n                197,\n                181,\n                209,\n                12,\n                47,\n                56,\n                235,\n                199,\n                251,\n                76,\n                86,\n                146,\n                160,\n                211,\n                207,\n                160,\n                33,\n                2,\n                136,\n                139,\n                218,\n                83,\n                164,\n                36,\n                70,\n                107,\n                4,\n                81,\n                98,\n                125,\n                242,\n                32,\n                144,\n                20,\n                59,\n                191,\n                124,\n                6,\n                14,\n                158,\n                172,\n                177,\n                227,\n                132,\n                38,\n                246,\n                176,\n                127,\n                42,\n                225,\n                33,\n                2,\n                174,\n                232,\n                150,\n                113,\n                80,\n                222,\n                226,\n                32,\n                246,\n                19,\n                222,\n                59,\n                35,\n                147,\n                32,\n                53,\n                90,\n                73,\n                136,\n                8,\n                8,\n                74,\n                147,\n                234,\n                243,\n                154,\n                52,\n                220,\n                214,\n                32,\n                36,\n                133,\n                33,\n                2,\n                212,\n                110,\n                146,\n                89,\n                208,\n                160,\n                187,\n                43,\n                203,\n                196,\n                97,\n                163,\n                230,\n                143,\n                52,\n                173,\n                202,\n                39,\n                184,\n                208,\n                143,\n                190,\n                152,\n                88,\n                83,\n                153,\n                43,\n                75,\n                16,\n                78,\n                39,\n                65,\n                33,\n                3,\n                41,\n                81,\n                148,\n                117,\n                199,\n                177,\n                60,\n                168,\n                211,\n                36,\n                15,\n                193,\n                222,\n                233,\n                113,\n                76,\n                158,\n                1,\n                253,\n                125,\n                17,\n                6,\n                203,\n                80,\n                16,\n                149,\n                43,\n                211,\n                227,\n                128,\n                47,\n                255,\n                33,\n                2,\n                253,\n                73,\n                27,\n                80,\n                28,\n                217,\n                165,\n                198,\n                13,\n                152,\n                194,\n                125,\n                84,\n                221,\n                160,\n                174,\n                70,\n                167,\n                15,\n                52,\n                156,\n                62,\n                83,\n                55,\n                163,\n                57,\n                72,\n                7,\n                239,\n                234,\n                213,\n                59,\n                33,\n                3,\n                59,\n                66,\n                21,\n                102,\n                193,\n                36,\n                223,\n                222,\n                77,\n                185,\n                222,\n                254,\n                64,\n                132,\n                183,\n                170,\n                78,\n                127,\n                54,\n                116,\n                71,\n                88,\n                217,\n                40,\n                6,\n                184,\n                247,\n                44,\n                46,\n                148,\n                51,\n                9,\n                33,\n                3,\n                83,\n                220,\n                198,\n                180,\n                207,\n                106,\n                210,\n                138,\n                206,\n                183,\n                247,\n                178,\n                219,\n                146,\n                164,\n                191,\n                7,\n                172,\n                66,\n                211,\n                87,\n                173,\n                247,\n                86,\n                243,\n                236,\n                167,\n                144,\n                102,\n                67,\n                20,\n                182,\n                33,\n                3,\n                41,\n                79,\n                71,\n                71,\n                116,\n                79,\n                201,\n                218,\n                244,\n                210,\n                43,\n                116,\n                192,\n                250,\n                181,\n                44,\n                95,\n                100,\n                188,\n                229,\n                25,\n                245,\n                236,\n                32,\n                71,\n                196,\n                246,\n                26,\n                195,\n                58,\n                242,\n                245,\n                33,\n                3,\n                132,\n                0,\n                29,\n                170,\n                136,\n                218,\n                189,\n                35,\n                219,\n                135,\n                141,\n                187,\n                28,\n                229,\n                180,\n                194,\n                165,\n                250,\n                114,\n                195,\n                17,\n                62,\n                53,\n                20,\n                191,\n                96,\n                35,\n                37,\n                208,\n                195,\n                123,\n                142,\n                33,\n                3,\n                144,\n                86,\n                208,\n                137,\n                242,\n                254,\n                114,\n                219,\n                192,\n                161,\n                71,\n                128,\n                180,\n                99,\n                91,\n                13,\n                200,\n                161,\n                180,\n                11,\n                122,\n                89,\n                16,\n                99,\n                37,\n                221,\n                27,\n                196,\n                92,\n                199,\n                4,\n                147,\n                33,\n                3,\n                151,\n                171,\n                142,\n                167,\n                176,\n                191,\n                133,\n                188,\n                127,\n                197,\n                107,\n                178,\n                123,\n                248,\n                94,\n                117,\n                80,\n                46,\n                148,\n                231,\n                106,\n                103,\n                129,\n                196,\n                9,\n                243,\n                242,\n                236,\n                61,\n                17,\n                34,\n                25,\n                33,\n                2,\n                119,\n                65,\n                115,\n                171,\n                143,\n                147,\n                184,\n                219,\n                79,\n                87,\n                12,\n                187,\n                82,\n                225,\n                166,\n                179,\n                51,\n                117,\n                253,\n                92,\n                73,\n                11,\n                237,\n                1,\n                155,\n                61,\n                47,\n                218,\n                39,\n                75,\n                204,\n                187,\n                33,\n                3,\n                193,\n                243,\n                192,\n                135,\n                76,\n                254,\n                52,\n                184,\n                19,\n                26,\n                243,\n                70,\n                153,\n                88,\n                154,\n                172,\n                236,\n                64,\n                147,\n                57,\n                151,\n                57,\n                174,\n                53,\n                46,\n                138,\n                70,\n                248,\n                10,\n                111,\n                104,\n                55,\n                95,\n                174\n            ]\n        ]\n    }\n}"
-        }
-      ]
-    },
-    {
-      "name": "list trx ids",
-      "event": [
-        {
-          "listen": "test",
-          "script": {
-            "type": "text/javascript",
-            "exec": [
-              "const txids = pm.response.json();",
-              "pm.collectionVariables.set(\"txids\", JSON.stringify(txids));",
-              "txids.forEach((id, i) => pm.collectionVariables.set(\"txid_\" + (i + 1), id));"
-            ]
-          }
-        }
-      ],
-      "request": {
-        "method": "GET",
-        "header": [],
-        "url": {
-          "raw": "{{base_url}}/block/{{block_hash}}/txids",
-          "host": [
-            "{{base_url}}"
-          ],
-          "path": [
-            "block",
-            "{{block_hash}}",
-            "txids"
-          ]
-        }
-      },
-      "response": [
-        {
-          "name": "list trx ids",
-          "originalRequest": {
-            "method": "GET",
-            "header": [],
-            "url": {
-              "raw": "{{base_url}}/block/{{block_hash}}/txids",
-              "host": [
-                "{{base_url}}"
-              ],
-              "path": [
-                "block",
-                "{{block_hash}}",
-                "txids"
-              ]
-            }
-          },
-          "status": "OK",
-          "code": 200,
-          "_postman_previewlanguage": null,
-          "header": [
-            {
-              "key": "Date",
-              "value": "Tue, 22 Dec 2026 18:14:09 GMT"
-            },
-            {
-              "key": "Content-Type",
-              "value": "application/json"
-            },
-            {
-              "key": "Transfer-Encoding",
-              "value": "chunked"
-            },
-            {
-              "key": "Connection",
-              "value": "keep-alive"
-            },
-            {
-              "key": "Vary",
-              "value": "Accept-Encoding"
-            },
-            {
-              "key": "cache-control",
-              "value": "public, max-age=157784630"
-            },
-            {
-              "key": "Access-Control-Allow-Origin",
-              "value": "*"
-            },
-            {
-              "key": "Access-Control-Expose-Headers",
-              "value": "x-total-results"
-            },
-            {
-              "key": "X-Frame-Options",
-              "value": "SAMEORIGIN"
-            },
-            {
-              "key": "Content-Security-Policy",
-              "value": "default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; img-src 'self' data:; style-src 'self' 'sha256-ZTGYN8gIWBWD6GuMfqbmApyOlBlmXCoO9Per/zOEiPc='; font-src 'self' data:; object-src 'none'"
-            },
-            {
-              "key": "Strict-Transport-Security",
-              "value": "max-age=31536000; includeSubDomains"
-            },
-            {
-              "key": "X-Content-Type-Options",
-              "value": "nosniff"
-            },
-            {
-              "key": "Referrer-Policy",
-              "value": "no-referrer"
-            },
-            {
-              "key": "X-Cache-Status",
-              "value": "MISS"
-            },
-            {
-              "key": "Content-Encoding",
-              "value": "gzip"
-            }
-          ],
-          "cookie": [],
-          "body": "[\n    \"aeda36ecde7e8660e957d506977a245957a6b9d4aa659aa98d9e4f3dd71ce3ea\",\n    \"7a3acedf198accc21451267a2bb8a9ef9ceeabd00069a4b816797383b4ee47ad\",\n    \"f0d8ea252727bd22bb414630ffe2ee9186f2140de87f53ebbb0bfc96d8fd5eb3\",\n    \"813a7af70f38d928d8403bc83e29629dc312488d380d0f36c9587bf84119a6ed\",\n    \"ecb5a773e750dc5ba8fa140c777873b928416c331b3f930a0f05452b1a0047e9\"\n]"
-        }
-      ]
-    },
-    {
-      "name": "get trx details",
-      "request": {
-        "method": "GET",
-        "header": [],
-        "url": {
-          "raw": "{{base_url}}/tx/{{txid_2}}",
-          "host": [
-            "{{base_url}}"
-          ],
-          "path": [
-            "tx",
-            "{{txid_2}}"
-          ]
-        }
-      },
-      "response": [
-        {
-          "name": "get trx details",
-          "originalRequest": {
-            "method": "GET",
-            "header": [],
-            "url": {
-              "raw": "{{base_url}}/tx/{{txid_2}}",
-              "host": [
-                "{{base_url}}"
-              ],
-              "path": [
-                "tx",
-                "{{txid_2}}"
-              ]
-            }
-          },
-          "status": "OK",
-          "code": 200,
-          "_postman_previewlanguage": null,
-          "header": [
-            {
-              "key": "Date",
-              "value": "Tue, 22 Dec 2026 18:46:48 GMT"
-            },
-            {
-              "key": "Content-Type",
-              "value": "application/json"
-            },
-            {
-              "key": "Transfer-Encoding",
-              "value": "chunked"
-            },
-            {
-              "key": "Connection",
-              "value": "keep-alive"
-            },
-            {
-              "key": "Vary",
-              "value": "Accept-Encoding"
-            },
-            {
-              "key": "cache-control",
-              "value": "public, max-age=157784630"
-            },
-            {
-              "key": "Access-Control-Allow-Origin",
-              "value": "*"
-            },
-            {
-              "key": "Access-Control-Expose-Headers",
-              "value": "x-total-results"
-            },
-            {
-              "key": "X-Frame-Options",
-              "value": "SAMEORIGIN"
-            },
-            {
-              "key": "Content-Security-Policy",
-              "value": "default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; img-src 'self' data:; style-src 'self' 'sha256-ZTGYN8gIWBWD6GuMfqbmApyOlBlmXCoO9Per/zOEiPc='; font-src 'self' data:; object-src 'none'"
-            },
-            {
-              "key": "Strict-Transport-Security",
-              "value": "max-age=31536000; includeSubDomains"
-            },
-            {
-              "key": "X-Content-Type-Options",
-              "value": "nosniff"
-            },
-            {
-              "key": "Referrer-Policy",
-              "value": "no-referrer"
-            },
-            {
-              "key": "X-Cache-Status",
-              "value": "MISS"
-            },
-            {
-              "key": "Content-Encoding",
-              "value": "gzip"
-            }
-          ],
-          "cookie": [],
-          "body": "{\n    \"txid\": \"1ed3dae64a380453a2af0151d610d1eb2b074413a07f88236383296ce1b2bc53\",\n    \"version\": 2,\n    \"locktime\": 0,\n    \"vin\": [\n        {\n            \"txid\": \"175e36eb605e72ae20d9c4daf1e22188c983dfa31ca3a4a39fc716e95d3b90a8\",\n            \"vout\": 1,\n            \"prevout\": {\n                \"scriptpubkey\": \"00146af8cf5ffe1f663cf39d472db69c1b46bce48269\",\n                \"scriptpubkey_asm\": \"OP_0 OP_PUSHBYTES_20 6af8cf5ffe1f663cf39d472db69c1b46bce48269\",\n                \"scriptpubkey_type\": \"v0_p2wpkh\",\n                \"scriptpubkey_address\": \"ex1qdtuv7hl7ranreuuagukmd8qmg67wfqnfdhqvrp\",\n                \"valuecommitment\": \"08a9c7e06a53158cc53582e1361e48c80081070063172744567927d9904fabd962\",\n                \"assetcommitment\": \"0a30c7227244f762ca80ab23d234e6b07149ca81ff9d82dd54c376132c0a70ae10\"\n            },\n            \"scriptsig\": \"\",\n            \"scriptsig_asm\": \"\",\n            \"witness\": [\n                \"3044022038b95e644422c303257b10b4cdaa7bf0728b48a81a8e79ea359ac19b8b602656022062fbd2b8f95fb6c04d2b403ee02bb3255d5f1ea6301a85624be9e815e5b535ab01\",\n                \"02939e59d872ff428a99083c4f4d8b50769ed79f0dfa0c5019e5c7df12810b5e7d\"\n            ],\n            \"is_coinbase\": false,\n            \"sequence\": 4294967295,\n            \"is_pegin\": false\n        },\n        {\n            \"txid\": \"f0d8ea252727bd22bb414630ffe2ee9186f2140de87f53ebbb0bfc96d8fd5eb3\",\n            \"vout\": 2,\n            \"prevout\": {\n                \"scriptpubkey\": \"0014ce6cadfd59875e45e300349c92a8055f1d67bc84\",\n                \"scriptpubkey_asm\": \"OP_0 OP_PUSHBYTES_20 ce6cadfd59875e45e300349c92a8055f1d67bc84\",\n                \"scriptpubkey_type\": \"v0_p2wpkh\",\n                \"scriptpubkey_address\": \"ex1qeek2ml2esa0ytccqxjwf92q9tuwk00yyyz3wh4\",\n                \"valuecommitment\": \"08f11d87bb48b0762a18ff34cf82f0629d6dd71b02a2f27096d1c52be149f5b6e6\",\n                \"assetcommitment\": \"0a64791b88c6b153dd90d64ed71001dbffa81df6adeffb7f4b09b139c3ff835a77\"\n            },\n            \"scriptsig\": \"\",\n            \"scriptsig_asm\": \"\",\n            \"witness\": [\n                \"30440220303e8fd904ad75c248e3efa3dac332beb17e0ea05fe61103a4bb279a260acba90220193e21e0b9ef9e57f06c640a18d326e1f2e72e0bce0dbc4e1bbd07fbe55ea0b301\",\n                \"03f92c950e263937a9ee9eae8f1aba58311a9d9d8b64baed3c42c6183a01e492f2\"\n            ],\n            \"is_coinbase\": false,\n            \"sequence\": 4294967295,\n            \"is_pegin\": false\n        }\n    ],\n    \"vout\": [\n        {\n            \"scriptpubkey\": \"0014e3e35fb26f214b4912ff5a444807bc5057eb7326\",\n            \"scriptpubkey_asm\": \"OP_0 OP_PUSHBYTES_20 e3e35fb26f214b4912ff5a444807bc5057eb7326\",\n            \"scriptpubkey_type\": \"v0_p2wpkh\",\n            \"scriptpubkey_address\": \"ex1qu034lvn0y995jyhltfzyspau2pt7kuex06tnwn\",\n            \"valuecommitment\": \"094f2e4886228551b2cdc865777fec60b2131bb1238847a42a1dd50d3fa6d840cc\",\n            \"assetcommitment\": \"0a79bd7d7ea0fb7faa6b2eae7290c862b050d520dfbb0d748f2ccfd468b2e48f3c\"\n        },\n        {\n            \"scriptpubkey\": \"0014756b0f3456b7f22d4cf210aa71aa704ada31da37\",\n            \"scriptpubkey_asm\": \"OP_0 OP_PUSHBYTES_20 756b0f3456b7f22d4cf210aa71aa704ada31da37\",\n            \"scriptpubkey_type\": \"v0_p2wpkh\",\n            \"scriptpubkey_address\": \"ex1qw44s7dzkklez6n8jzz48r2nsftdrrk3hck0pff\",\n            \"valuecommitment\": \"097044834c64fc85db2313f7165b4c27104a8e45df23a60335dbf426ddb95911fb\",\n            \"assetcommitment\": \"0b1a4cf80daadc3d3d0f663e98f2187f00347e386c0e759304b370bb6595528e3b\"\n        },\n        {\n            \"scriptpubkey\": \"0014ce6cadfd59875e45e300349c92a8055f1d67bc84\",\n            \"scriptpubkey_asm\": \"OP_0 OP_PUSHBYTES_20 ce6cadfd59875e45e300349c92a8055f1d67bc84\",\n            \"scriptpubkey_type\": \"v0_p2wpkh\",\n            \"scriptpubkey_address\": \"ex1qeek2ml2esa0ytccqxjwf92q9tuwk00yyyz3wh4\",\n            \"valuecommitment\": \"0889b6ced55b7dcb8e923bfd4463e501c641ee82718feb1f71432c8ed950627416\",\n            \"assetcommitment\": \"0a12854c80fcee905e3070351a7f9618b0e9f625e37a5b85ef2df379c216c093b0\"\n        },\n        {\n            \"scriptpubkey\": \"\",\n            \"scriptpubkey_asm\": \"\",\n            \"scriptpubkey_type\": \"fee\",\n            \"value\": 40,\n            \"asset\": \"6f0279e9ed041c3d710a9f57d0c02928416460c4b722ae3457a11eec381c526d\"\n        }\n    ],\n    \"size\": 13556,\n    \"weight\": 15065,\n    \"fee\": 40,\n    \"status\": {\n        \"confirmed\": true,\n        \"block_height\": 4199895,\n        \"block_hash\": \"da2d4c5ab7d599dcc303587cd02984e451ad42d01b27e6d94b79d17f90bf8d06\",\n        \"block_time\": 1797963310\n    },\n    \"discount_vsize\": 392,\n    \"discount_weight\": 1568\n}"
-        }
-      ]
-    },
-    {
-      "name": "get trx confirmation status",
-      "request": {
-        "method": "GET",
-        "header": [],
-        "url": {
-          "raw": "{{base_url}}/tx/{{txid_2}}/status",
-          "host": [
-            "{{base_url}}"
-          ],
-          "path": [
-            "tx",
-            "{{txid_2}}",
-            "status"
-          ]
-        }
-      },
-      "response": [
-        {
-          "name": "get trx confirmation status",
-          "originalRequest": {
-            "method": "GET",
-            "header": [],
-            "url": {
-              "raw": "{{base_url}}/tx/{{txid_2}}/status",
-              "host": [
-                "{{base_url}}"
-              ],
-              "path": [
-                "tx",
-                "{{txid_2}}",
-                "status"
-              ]
-            }
-          },
-          "status": "OK",
-          "code": 200,
-          "_postman_previewlanguage": null,
-          "header": [
-            {
-              "key": "Date",
-              "value": "Tue, 22 Dec 2026 18:48:00 GMT"
-            },
-            {
-              "key": "Content-Type",
-              "value": "application/json"
-            },
-            {
-              "key": "Transfer-Encoding",
-              "value": "chunked"
-            },
-            {
-              "key": "Connection",
-              "value": "keep-alive"
-            },
-            {
-              "key": "Vary",
-              "value": "Accept-Encoding"
-            },
-            {
-              "key": "cache-control",
-              "value": "public, max-age=157784630"
-            },
-            {
-              "key": "Access-Control-Allow-Origin",
-              "value": "*"
-            },
-            {
-              "key": "Access-Control-Expose-Headers",
-              "value": "x-total-results"
-            },
-            {
-              "key": "X-Frame-Options",
-              "value": "SAMEORIGIN"
-            },
-            {
-              "key": "Content-Security-Policy",
-              "value": "default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; img-src 'self' data:; style-src 'self' 'sha256-ZTGYN8gIWBWD6GuMfqbmApyOlBlmXCoO9Per/zOEiPc='; font-src 'self' data:; object-src 'none'"
-            },
-            {
-              "key": "Strict-Transport-Security",
-              "value": "max-age=31536000; includeSubDomains"
-            },
-            {
-              "key": "X-Content-Type-Options",
-              "value": "nosniff"
-            },
-            {
-              "key": "Referrer-Policy",
-              "value": "no-referrer"
-            },
-            {
-              "key": "X-Cache-Status",
-              "value": "MISS"
-            },
-            {
-              "key": "Content-Encoding",
-              "value": "gzip"
-            }
-          ],
-          "cookie": [],
-          "body": "{\n    \"confirmed\": true,\n    \"block_height\": 4199895,\n    \"block_hash\": \"da2d4c5ab7d599dcc303587cd02984e451ad42d01b27e6d94b79d17f90bf8d06\",\n    \"block_time\": 1797963310\n}"
+          "body": "{\n    \"confirmed\": true,\n    \"block_height\": 3000009,\n    \"block_hash\": \"641d48c6cb93500d1773a8ceb9bdf6766aa921a43b30e77cacd01bf3cde97e78\",\n    \"block_time\": 1724373967\n}"
         }
       ]
     },
@@ -884,7 +799,7 @@
           "header": [
             {
               "key": "Date",
-              "value": "Tue, 22 Dec 2026 18:50:19 GMT"
+              "value": "Wed, 23 Dec 2026 09:10:07 GMT"
             },
             {
               "key": "Content-Type",
@@ -934,13 +849,13 @@
         "method": "GET",
         "header": [],
         "url": {
-          "raw": "{{base_url}}/block/{{malformed_hash}}",
+          "raw": "{{base_url}}/block/{{non_existent_hash}}",
           "host": [
             "{{base_url}}"
           ],
           "path": [
             "block",
-            "{{malformed_hash}}"
+            "{{non_existent_hash}}"
           ]
         }
       },
@@ -967,7 +882,7 @@
           "header": [
             {
               "key": "Date",
-              "value": "Tue, 22 Dec 2026 20:02:32 GMT"
+              "value": "Wed, 23 Dec 2026 09:11:08 GMT"
             },
             {
               "key": "Content-Type",
@@ -1154,6 +1069,14 @@
     },
     {
       "key": "txid_9",
+      "value": ""
+    },
+    {
+      "key": "given_height",
+      "value": ""
+    },
+    {
+      "key": "non_existent_hash",
       "value": ""
     }
   ]

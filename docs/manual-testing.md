@@ -2,52 +2,52 @@
 
 ## Run details
 
-- **Latest run:** 23 Dec 2026, 02:19:03–02:19:07 (UTC+06:00, Dhaka), Postman Collection Runner
+- **Latest run:** 23 Dec 2026, 15:19:05–15:19:09 (UTC+06:00, Dhaka), Postman Collection Runner
 - **Base URL:** `https://blockstream.info/liquid/api`
 - **API reference:** [Blockstream Esplora API](https://github.com/Blockstream/esplora/blob/master/API.md)
-- **Evidence:** [Latest Postman run](../Liquid%20Esplora.postman_test_run.json) · [Postman collection](../Liquid%20Esplora.postman_collection.json)
+- **Evidence:** [Latest Postman run](../Liquid%20Esplora.postman_test_run.json) · [Postman collection with saved response Examples](../Liquid%20Esplora.postman_collection.json)
 - **Run outcome:** 10 GET requests; 6 returned HTTP 200, 3 returned HTTP 400, and 1 returned HTTP 404. No Postman assertions were defined.
 
-The latest run export includes request URLs and statuses but no response bodies. The collection has a saved `Block not found` Example for the all-zero block hash.
+The run export has request URLs and statuses but no response bodies. Saved collection Examples captured shortly before this run contain the historical fixture response bodies described below.
 
 ## Exploration charters
 
-### 1. Follow a block and inspect a transaction
+### 1. Trace the fixed Liquid fixture
 
-- **Question:** Can I follow a height through block details and transaction lookup, including Liquid output fields and confirmation?
-- **Requests:** `/blocks/tip/height`, `/block-height/{height}`, `/block/{hash}`, `/block/{hash}/txids`, `/tx/{txid}`, `/tx/{txid}/status`.
-- **Evidence:** Matching height/hash, transaction membership, explicit and commitment output fields, and confirmation details.
+- **Question:** Do the supplied historical height, block, transaction list, transaction, and status agree?
+- **Requests:** `GET /block-height/3000009`, block details and txids using the supplied block hash, and transaction details/status using the supplied confidential transaction ID.
+- **Evidence:** Matching block hash, height, tx count, transaction membership, output forms, and confirmation details.
 
-### 2. Check invalid and missing inputs
+### 2. Distinguish malformed and missing inputs
 
-- **Question:** Does the API distinguish malformed identifiers from a valid-format identifier with no matching block?
-- **Requests:** non-numeric height, malformed block hash, malformed transaction ID, and valid-format nonexistent block hash.
-- **Evidence:** Status and response body for each request, distinguishing malformed from not found.
+- **Question:** Does Liquid Esplora distinguish invalid syntax from a valid-format identifier with no matching resource?
+- **Requests:** Non-numeric height, malformed block hash, malformed transaction ID, and a valid-format nonexistent block hash.
+- **Evidence:** Status codes and response bodies that distinguish HTTP 400 input errors from HTTP 404 missing resources.
 
 ## Request results
 
 | # | Request and input | Expected | Latest run | Response evidence |
 |---|---|---|---|---|
-| 1 | `GET /blocks/tip/height` | Current height as an integer | 200 | Body not included in run export. |
-| 2 | `GET //block-height/4200018` | Resolve height to hash | 200 | Body not included; request has a double slash. |
-| 3 | `GET /block/4f6ea38a…7e4c2119` | Block details for the resolved hash | 200 | Body not included. |
-| 4 | `GET /block/4f6ea38a…7e4c2119/txids` | Transaction ID list | 200 | Body not included. |
-| 5 | `GET /tx/8de0de15…01d86cb7` | Transaction details and Liquid outputs | 200 | Body not included. |
-| 6 | `GET /tx/8de0de15…01d86cb7/status` | Status for the same transaction | 200 | Body not included; same txid as request 5. |
-| 7 | `GET //block-height/K0000939233` | Reject a non-numeric height | 400 | Body not included in run export. |
-| 8 | `GET /block/0000…0000` (64 zeroes; labeled malformed) | Reject malformed hash | 404 | The hash is valid-format; this is a missing-resource response, not malformed-input behavior. |
-| 9 | `GET /block/%7B%7Bnon_existent_hash%7D%7D` (unresolved template) | Return not found | 400 | The placeholder was URL-encoded instead of replaced with a 64-character hex hash. |
-| 10 | `GET /tx/5ce71ca4…f7c99ku` | Reject malformed transaction ID | 400 | Body not included in run export. |
+| 1 | `GET /blocks/tip/height` | Current height is an integer | 200 | Body not included in run export. |
+| 2 | `GET //block-height/3000009` | Return supplied hash | 200 | Saved Example returns `641d48c6…de97e78`; request has a double slash. |
+| 3 | `GET /block/641d48c6…de97e78` | Height 3000009 and `tx_count: 3` | 200 | Saved Example `id` matches the supplied hash; height is `3000009`, `tx_count` is `3`. |
+| 4 | `GET /block/641d48c6…de97e78/txids` | Three unique IDs including the fixture txid | 200 | Saved Example has 3 IDs and includes `5ce71ca4…c94b7`. |
+| 5 | `GET /tx/5ce71ca4…c94b7` | Transaction details with both Liquid output forms | 200 | Saved Example has 2 outputs with value/asset commitments and one explicit fee output (`value: 249`, with an asset ID). |
+| 6 | `GET /tx/5ce71ca4…c94b7/status` | Confirmed in the historical block | 200 | Saved Example says confirmed at height `3000009` with the supplied block hash. |
+| 7 | `GET //block-height/K0000939233` | Reject non-numeric height | 400 | Saved Example body: `Invalid number`. |
+| 8 | `GET /block/not-a-valid-block-hash` | Reject malformed hash | 400 | Saved Example body: `Invalid hex string`. |
+| 9 | `GET /block/0000…0000` (64 zeroes) | Return not found for valid-format hash | 404 | Saved Example body: `Block not found`. |
+| 10 | `GET /tx/5ce71ca4…f7c99ku` | Reject malformed transaction ID | 400 | Saved Example body: `Invalid hex string`. |
 
 ## Documented observations
 
-1. **Related lookup requests:** The latest run uses height `4200018`, block hash `4f6ea38a…7e4c2119` for details and txids, and transaction ID `8de0de15…01d86cb7` for details and status. All six returned 200. The run has no response bodies, so it does not verify response relationships or transaction membership.
-2. **Malformed versus missing:** The 64-zero hash is valid-format and returned 404, so it provides missing-resource evidence despite being labeled malformed. The separate missing-resource request sent the literal unresolved `{{non_existent_hash}}` placeholder and returned 400. Replace the placeholder with a valid 64-character hex value before rerunning. A genuinely malformed block-hash request is still needed.
-3. **Output evidence:** The latest transaction request returned 200, but its response body was not saved. The run does not show explicit and confidential `vout` fields for this transaction or the supplied historical fixture.
+1. **Fixed fixture chain:** The latest run uses the assignment’s height `3000009`, supplied block hash, and supplied transaction ID. All six related requests returned 200. Saved Examples confirm the block’s three txids include the supplied transaction, show two confidential outputs and one explicit fee output, and confirm the transaction in the same block.
+2. **Observation → follow-up:** The `not-a-valid-block-hash` input returned 400 with `Invalid hex string`; the 64-zero hash returned 404 with `Block not found`. These requests now distinguish malformed input from a valid-format missing resource.
+3. **Evidence limitation:** Saved collection Examples provide response bodies, but the latest run export itself records only URLs, statuses, and timings.
 
 ### Charter conclusions
 
-- **Charter 1:** Related requests returned 200 and reused the same block hash and transaction ID. Response relationships, transaction membership, and output fields remain unverified because the run export has no bodies.
-- **Charter 2:** The malformed height and transaction ID returned 400. The 64-zero hash returned 404 as a missing resource. The unresolved placeholder returned 400, so that request did not test a valid-format missing identifier.
+- **Charter 1:** The saved fixture Examples agree on block hash, height, tx count, transaction membership, output forms, and confirmation. The latest run returned 200 for each related request.
+- **Charter 2:** The malformed height, block hash, and transaction ID returned 400; the valid-format 64-zero block hash returned 404. The saved error Examples distinguish malformed input from a missing resource.
 
 **Confirmed API defects:** None observed.
